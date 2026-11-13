@@ -3,7 +3,7 @@
 <!-- Host this page at a public URL (fundedarmy.com or GitHub Pages) and paste that URL into
      Play Console → Store listing → Privacy policy. Update the date whenever the text changes. -->
 
-**Last updated: 28 October 2026**
+**Last updated: 12 November 2026**
 
 Boutiques is made by FundedArmy ("we", "us"). It helps people in Rewari, Haryana find local boutiques and their outfits. This page explains what the app collects, why, and how to delete it.
 
@@ -17,6 +17,7 @@ You can browse boutiques and outfits without signing in. Then we collect only:
 
 - **Crash reports.** If the app crashes, a report goes to Sentry (see below). It has the device model, Android version, app version, a random installation ID and what the app was doing. It has no name or email.
 - **Your location, only if you allow it.** See "Location" below.
+- **Counts of what people look at.** We count, per boutique and outfit per day, how many times they are opened and how many times someone taps WhatsApp, Call, Directions or Share. Only the totals are stored, with nothing about who tapped: no name, account, device ID or IP address. Our admins see the totals, and so may the boutique's owner.
 
 Your language choice and other settings stay on your phone.
 
@@ -34,7 +35,7 @@ We also record review decisions on your boutique (approved, rejected and why, su
 
 ### Push notifications
 
-If you allow notifications, the app saves a push token for your device. We use it to tell you about your boutique's review. Push messages are delivered by Expo's push service. Signing out removes the token.
+If you allow notifications, the app saves a push token for your device. We use it to tell you about your boutique's review and to send announcements. Push messages are delivered by Expo's push service. Signing out removes the token. If the app is no longer on your phone, the token stops working; we then delete it and keep a note of when, linked to your account, for 90 days.
 
 ## Location
 
@@ -54,7 +55,8 @@ We do not sell your data. We do not show ads. These companies process data for u
 ## How long we keep data
 
 - Your profile, saved outfits, listings and notifications stay while your account exists. They are deleted when you delete the account.
-- Push tokens are deleted when you sign out or delete the account.
+- Push tokens are deleted when you sign out or delete the account, or once they stop working. The note that a token stopped working is deleted after 90 days.
+- Counts of shop and outfit views and taps are not linked to anyone and are kept as totals.
 - Crash reports are deleted automatically after 90 days.
 - Server logs that do not identify you are deleted automatically after a short time.
 - Copies in database backups are removed within 30 days of deletion.
