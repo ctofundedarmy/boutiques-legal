@@ -3,7 +3,7 @@
 <!-- Host this page at a public URL (fundedarmy.com or GitHub Pages) and paste that URL into
      Play Console → Store listing → Privacy policy. Update the date whenever the text changes. -->
 
-**Last updated: 12 November 2026**
+**Last updated: 30 November 2026**
 
 Boutiques is made by FundedArmy ("we", "us"). It helps people in Rewari, Haryana find local boutiques and their outfits. This page explains what the app collects, why, and how to delete it.
 
@@ -17,7 +17,7 @@ You can browse boutiques and outfits without signing in. Then we collect only:
 
 - **Crash reports.** If the app crashes, a report goes to Sentry (see below). It has the device model, Android version, app version, a random installation ID and what the app was doing. It has no name or email.
 - **Your location, only if you allow it.** See "Location" below.
-- **Counts of what people look at.** We count, per boutique and outfit per day, how many times they are opened and how many times someone taps WhatsApp, Call, Directions or Share. Only the totals are stored, with nothing about who tapped: no name, account, device ID or IP address. Our admins see the totals, and so may the boutique's owner.
+- **Counts of what people look at.** We count, per boutique and outfit per day, how many times they are opened and how many times someone taps WhatsApp, Call, Directions or Share. This covers the app and our website. Only the totals are stored, with nothing about who tapped: no name, account, device ID or IP address. Our admins see the totals, and so may the boutique's owner.
 
 Your language choice and other settings stay on your phone.
 
@@ -51,6 +51,8 @@ We do not sell your data. We do not show ads. These companies process data for u
 | Supabase | Our database, file storage and sign-in sessions | Mumbai, India (AWS region ap-south-1) |
 | Sentry | Crash reports | Sentry's servers outside India (United States or European Union) |
 | Expo | Delivering push notifications | Expo's servers (United States) |
+| Vercel | Serving our website, myboutiques.in. Like any web host, it sees visitors' IP addresses to do this | Vercel's servers around the world |
+| Cloudflare | Serving outfit links shared from earlier versions of the app. Like any web host, it sees visitors' IP addresses to do this | Cloudflare's servers around the world |
 
 ## How long we keep data
 
